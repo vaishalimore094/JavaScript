@@ -1,0 +1,66 @@
+<!--------DOM Events------it consists function ------------------
+1.onclick--->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+   
+   
+    <!-----------dropdown example1------>
+    <select name="" id="car" onchange="handleoptions()">
+        <option value="BMW">bmw</option>
+        <option value="HONDA">honda</option>
+        <option value="MG">mg</option>
+    </select>
+
+    <!----------colour picker example2--------->
+    <h1 id="heading">Vaishali More</h1>
+    <span> heading color</span>
+    <input type="color" name="" id="colourpicker"onchange="handlecolorpicker()">
+
+    <!-------------theme-------------------->
+    <span>Theme</span>
+    <input type="color" name="" id="theme" onchange="Handletheme()">
+
+    <h2 id="output"></h2>
+    
+    <script>
+
+   
+//dropdownexample
+    function handleoptions(){
+    const outputvalue=document.querySelector("#car").value;
+    document.querySelector("#output").innerText=`you select:-${outputvalue}`;
+
+    }
+
+    
+//colour picker for h1 tag
+    function handlecolorpicker(){
+     let colorpicker=document.getElementById("colourpicker").value;
+    console.log(colorpicker);//#c32c2c
+    document.getElementById("heading").style.color=colorpicker;//colour channge in ui h1 tag//vaishali more
+    //document.body.style.backgroundColor=colorpicker;  ---apply all background
+    }
+    
+    //Theme
+
+    function Handletheme(){
+        let themes=document.querySelector("#theme").value;
+        document.body.style.background=themes;
+
+   
+    
+    }
+    
+    
+
+    
+    </script>
+</body>
+</html>

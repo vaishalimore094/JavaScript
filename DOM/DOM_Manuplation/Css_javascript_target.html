@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     h1{
+        text-align: center;
+        color: brown;
+     }
+    </style>
+</head>
+<body>
+    
+    <h1 id="heading">hello class</h1>
+
+    <img src="./Screenshot (16).png" alt="" width="400px">
+
+ 
+  <script>
+
+     //queryselector---------------------------------------------------------------
+       // id,class,tagname target by using queryselector work with css
+       //1.id--by using javascript
+
+       let f=document.querySelector("h1").style.color="green";
+       console.log(f);// CSSStyleDeclaration {accentColor: '', additiveSymbols: '', alignContent: '', alignItems: '', alignSelf: '', …}
+
+
+       //---------------or----------------------
+       let x=document.querySelector("h1").style;
+       x.color="red";
+       x.backgroundColor="black";
+       x.textAlign="right";
+     
+       //------attributes target--------------------------------
+
+       let img=document.querySelector("img").attributes[0].value="./Screenshot (18).png";//change image by using attribute
+       console.log(img);
+       
+
+  </script>
+
+</body>
+</html>

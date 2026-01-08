@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //sync without timeout
+
+/*let a=10;
+console.log("hello");//hello
+console.log(a);//10
+console.log(b);//not defined error
+console.log("vaishali more");//not executed
+console.log("vaishali");//not executed*/
+
+//with timeout
+
+let a=10;
+console.log("hello");//hello
+console.log(a);//10
+setTimeout(()=>{
+    //console.log(b);
+    console.log("Bavi");//after 3s print Bavi
+    
+},3000);//3sec after run(Uncaught ReferenceError: b is not defined)
+console.log("vaishali more");//vaishali more
+console.log("vaishali");//vaishali
+</script>
+</body>
+</html>

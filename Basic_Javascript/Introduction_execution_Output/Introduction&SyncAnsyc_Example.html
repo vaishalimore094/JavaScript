@@ -1,0 +1,37 @@
+<!----------Introduction--------1195 launch--Mocha then livescript then Javascript---
+--major change in 2015----------------->
+
+<!-------JAVAScript is single thread programming language,Synchronous prograamming language
+-single thread-___________
+               _____________
+               ______________ all lines--line by line code checkes and executes and got third line got error--then its break and not  run others line----
+--check output in browser---chrome--v8 Engine----FrontEnd(javascript)---backend(Node JS)
+                          ---safari--javascript score-----different in different ways-----
+                          
+---->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        console.log("wake up");
+        console.log("Make coffee--------5min");
+        console.log("read news paper");//sync example
+        console.log("Brush");
+    </script>
+    <script>
+console.log("wake up");//asnysc shortform
+      setTimeout(() => {
+        console.log("Make coffee--------5min");
+        console.log("Drink coffee");
+      }, 5000);  
+        console.log("read news paper");//clg shortform conosole.log
+        console.log("Brush");
+
+    </script>
+</body>
+</html>

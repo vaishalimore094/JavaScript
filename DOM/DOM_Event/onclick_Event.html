@@ -1,0 +1,42 @@
+<!--------DOM Events------it consists function ------------------
+1.onclick--->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Vaishali More</h1>
+    <button onclick="changevalue()">Change</button>
+
+     <h1 id="heading">Vaishali More</h1>
+    <button onclick="handlechange()">click</button>
+
+    <img src="./Screenshot (16).png" alt="" width="400px">
+    <button onclick="changeimage()">change image</button>
+    <script>
+    //events-----------------
+    function changevalue(){
+
+        console.log("Fun done");// Fun done--after clickimg change button in UI
+        let a=document.querySelector("h1");
+        a.innerText="Jayant ingale"//jayant ingale in UI
+        a.style.color="green";
+        
+    }
+
+     function handlechange(){
+
+       let a=document.getElementById("heading");
+       a.style.color="blue";
+        
+    }
+    function changeimage() {
+        document.querySelector("img").attributes[0].value="./Screenshot (18).png";
+        
+    }
+    </script>
+</body>
+</html>

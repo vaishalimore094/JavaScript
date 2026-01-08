@@ -1,0 +1,62 @@
+
+<!---------------it represent object-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS</title>
+</head>
+<body>
+    <h1 id="heading">hello class</h1>
+
+    <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eos, qui?
+    </p>
+
+    
+    <h2 class="c1">Lorem ipsum dolor sit amet.</h2>
+    <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h2>
+    <h2>Lorem, ipsum dolor.</h2>
+    <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium, quia deleniti.</h2>
+
+    <h5 class="c1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, sint.</h5>
+
+    <script>
+        //document object model
+        //1.id,class,tagname,queryselector and queryselector all
+
+        //1.id--------------------------------
+        
+        console.log(document.getElementById("heading").innerText="vaishali");//innertext=hello class
+        //o/p=vaishali
+
+        //2.id--always unique thtas why we cant assign multiple tag
+       let a= document.getElementById("heading").innerText="vaishali more";//vaishali more
+       console.log(a);
+
+       //class--array collection,multiple tag assign with class----------------------------------
+
+       let b=document.getElementsByClassName("c1")[1];
+       console.log(b);//HTMLCollection [h2.c1]
+       //0: h2.c1
+       //HTMLCollection(2) [h2.c1, h5.c1]
+       //0: h2.c1--0 index
+       // 1: h5.c1---1 index
+
+       let c=document.getElementsByClassName("c1")[1].innerText="kal ho na ho";
+       console.log(c);//kal ho na ho
+
+       //tagname---rray collection,multiple tag assign with tag
+       let d=document.getElementsByTagName("h2")[1];
+       console.log(d);//HTMLCollection(4) [h2.c1, h2, h2, h2]
+       //HTMLCollection(4) [h2.c1, h2, h2, h2]---after target1
+       
+       
+       let e=document.getElementsByTagName("h2")[1].innerText="bavi";
+       console.log(e);//bavi----------change tag
+   
+    </script>
+</body>
+</html>

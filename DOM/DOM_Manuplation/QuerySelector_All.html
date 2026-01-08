@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js2</title>
+</head>
+<body>
+
+    <h1 id="heading">hello class</h1>
+
+  <p class="p1">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus dolores sit vero perspiciatis eveniet. Aliquid?
+  </p>
+
+
+    <p class="p1">
+        Lorem ipsum dolor sit amet.
+    </p>
+    <h3 id="vaishalimore">Vaishali</h3>
+  <script>
+
+     //queryselector---------------------------------------------------------------
+       // id,class,tagname target by using queryselector work with css
+       //1.id
+
+       let f=document.querySelector("h1");
+       console.log(f);// <h1 id="heading">hello class</h1>
+
+       //2.class----------------------
+       //we given two p1 but its target only only p1 bcz query selectoer it works only first value.
+       //if we want all value then we target query selectorAll
+       let p=document.querySelector(".p1");
+       console.log(p);
+       //<p class="p1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus dolores sit vero perspiciatis eveniet. Aliquid?</p>
+       
+//queryselectorAll----------------------------------------
+//it wrorks all value we targeted
+
+let q=document.querySelectorAll(".p1");
+       console.log(q);//NodeList(2) 
+       // [p.p1, p.p1]
+       // 0: p.p1
+       // 1: p.p1
+       // length: 2
+       // [[Prototype]]: NodeList
+
+       //tagname----------------------------------------
+
+       let a=document.querySelectorAll("p");
+       console.log(a);//NodeList(2) [p.p1, p.p1]
+       // 0: p.p1
+       // 1: p.p1
+       // length: 2
+       // [[Prototype]]: NodeList
+
+       //id-------------unique
+       //we use selector only bcz its unique
+       //cant use selectorall
+       let b=document.querySelector("#vaishalimore");
+       console.log(b);//<h3 id="vaishalimore">Vaishali</h3>
+      //change id
+      let c=document.querySelector("#vaishalimore").innerText="bavi";
+       console.log(c);//bavi
+  </script>
+</body>
+</html>
